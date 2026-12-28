@@ -1,0 +1,8 @@
+{
+  "name": "Remix Apex Drive: Mobile Racing Evolution",
+  "description": "Transform your basic game prototype into a stunning, high-performance mobile driving experience with advanced physics and dynamic environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
